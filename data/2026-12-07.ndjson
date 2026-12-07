@@ -6,3 +6,11 @@
 {"ts":"2026-12-07T04:11:00+00:00","idparc":"PRE","nom":"Les Préales","etatouverture":"OUVERT","capacite":269,"dispo":268}
 {"ts":"2026-12-07T04:11:00+00:00","idparc":"SJG","nom":"Saint-Jacques - Gaîté","etatouverture":"OUVERT","capacite":773,"dispo":748}
 {"ts":"2026-12-07T04:11:00+00:00","idparc":"VU","nom":"Villejean-Université","etatouverture":"OUVERT","capacite":389,"dispo":372}
+{"ts":"2026-12-07T15:33:00+00:00","idparc":"CVI","nom":"Cesson-Viasilva","etatouverture":"OUVERT","capacite":815,"dispo":192}
+{"ts":"2026-12-07T15:33:00+00:00","idparc":"HFR","nom":"Henri Fréville","etatouverture":"OUVERT","capacite":416,"dispo":66}
+{"ts":"2026-12-07T15:33:00+00:00","idparc":"JFK","nom":"J.F. Kennedy","etatouverture":"OUVERT","capacite":398,"dispo":133}
+{"ts":"2026-12-07T15:33:00+00:00","idparc":"LGA","nom":"Les Gayeulles","etatouverture":"OUVERT","capacite":402,"dispo":224}
+{"ts":"2026-12-07T15:33:00+00:00","idparc":"POT","nom":"La Poterie","etatouverture":"OUVERT","capacite":692,"dispo":107}
+{"ts":"2026-12-07T15:33:00+00:00","idparc":"PRE","nom":"Les Préales","etatouverture":"OUVERT","capacite":269,"dispo":247}
+{"ts":"2026-12-07T15:33:00+00:00","idparc":"SJG","nom":"Saint-Jacques - Gaîté","etatouverture":"OUVERT","capacite":773,"dispo":256}
+{"ts":"2026-12-07T15:33:00+00:00","idparc":"VU","nom":"Villejean-Université","etatouverture":"OUVERT","capacite":389,"dispo":49}
